@@ -1,0 +1,23 @@
+{
+  "title": "Disproof of Problem 1.47 (arXiv:0906.2621) in Pure Lean 4",
+  "description": "This directory contains a complete, self-contained disproof and Lean 4 formalization of Problem 1.47 from:",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:0906.2621",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
